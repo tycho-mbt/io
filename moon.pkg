@@ -2,6 +2,8 @@ import {
   "moonbitlang/core/encoding/utf8" @utf8,
 }
 
+supported_targets = "native+js"
+
 pkgtype(kind: "library")
 
 // Four stateless functions, two implementations, one package.
