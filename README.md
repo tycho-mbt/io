@@ -49,6 +49,9 @@ let t0 = @io.now_ms()
 ## Smoke tests
 
 ```sh
-moon run io/smoke --target native   # round trip through the real file system
-moon run io/smoke_js --target js    # same contract against the in-page map
+moon run smoke --target native      # round trip through the real file system
+moon run smoke_js --target js       # same contract against the in-page map
 ```
+
+From the [Tycho meta-repo](https://github.com/tycho-mbt/tycho) the same packages are
+addressed through the workspace member: `moon run io/smoke --target native`.
